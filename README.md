@@ -1,8 +1,4 @@
-<h1 align="center">Robin Benítez Mora</h1>
-
-<h3 align="center">Ingeniero Mecánico · PMP® · Eficiencia energética industrial</h3>
-
-<p align="center">Vapor, secado y procesos térmicos · Estructuración de proyectos · Evaluación de inversiones</p>
+<p align="center"><img src="portada-vapor.svg" alt="Robin Benítez Mora · Ingeniero Mecánico · PMP® · Eficiencia energética industrial" width="100%"/></p>
 
 ---
 
