@@ -14,6 +14,7 @@ Soy Ingeniero Mecánico de la Universidad Tecnológica de Pereira, Especialista 
 - ☀️ Energía solar fotovoltaica: dirigí la instalación de un sistema de 1 MW que cubre el 50% de la energía de una planta.
 - 🏗️ Estructuración de proyectos con el estándar PMI: alcance, presupuesto, cronograma y riesgos.
 - 📊 Evaluación de inversiones: retorno, CAPEX, OPEX y beneficios tributarios de la Ley 1715.
+- 📈 Ciencia y analítica de datos con Python aplicada a la energía: consumos, tendencias y estimación de ahorros.
 - 🔧 12 años dirigiendo mantenimiento industrial, con CAPEX de hasta USD 5 millones al año.
 
 ### Formación
@@ -37,6 +38,6 @@ Soy Ingeniero Mecánico de la Universidad Tecnológica de Pereira, Especialista 
 
 ### Contacto
 
-- 🌐 Portafolio: [main--joyful-cajeta-55bb48.netlify.app](https://main--joyful-cajeta-55bb48.netlify.app)
+- 🌐 Portafolio: [joyful-cajeta-55bb48.netlify.app](https://joyful-cajeta-55bb48.netlify.app)
 - 💼 LinkedIn: [linkedin.com/in/robin-benitez-mora](https://www.linkedin.com/in/robin-benitez-mora)
 - 📫 Correo: **robinbenitez@yahoo.com**
