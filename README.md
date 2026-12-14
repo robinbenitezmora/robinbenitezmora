@@ -1,34 +1,42 @@
-<img src="https://user-images.githubusercontent.com/90795408/185757659-cd433fe2-e608-4833-be58-2f174a4aaa3d.jpg" align="center" alt="robinbenitezmora" />
+<h1 align="center">Robin Benítez Mora</h1>
 
-<h1 align="center">Hello There! 👋, I'm Robin</h1>
+<h3 align="center">Ingeniero Mecánico · PMP® · Eficiencia energética industrial</h3>
 
-<h3 align="center">Full-Stack Developer and Mechanical Engineer from Colombia, leveraging a strong technical background and a passion for creating intuitive web applications. With experience in both frontend and backend development, I bring a mix of engineering and software skills.</h3>
+<p align="center">Vapor, secado y procesos térmicos · Estructuración de proyectos · Evaluación de inversiones</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=robinbenitezmora&label=Profile%20views&color=0e75b6&style=flat" alt="robinbenitezmora" /> </p>
+---
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=robinbenitezmora" alt="robinbenitezmora" /></a> </p>
+### Sobre mí
 
-- 🔭 I’m currently working on [Microverse projects](https://dazzling-gelato-a01006.netlify.app)
+Soy Ingeniero Mecánico de la Universidad Tecnológica de Pereira, Especialista en Gerencia de Proyectos de la Universidad EAFIT y Project Management Professional (PMP®) desde 2020. Trabajo en el Eje Cafetero ayudando a plantas industriales a encontrar dónde se pierde la energía y cuánto vale recuperarla.
 
-- 🌱 I’m currently learning **Web Development**
+- ⚡ Eficiencia energética en vapor, secado con aire caliente y procesos térmicos.
+- ☀️ Energía solar fotovoltaica: dirigí la instalación de un sistema de 1 MW que cubre el 50% de la energía de una planta.
+- 🏗️ Estructuración de proyectos con el estándar PMI: alcance, presupuesto, cronograma y riesgos.
+- 📊 Evaluación de inversiones: retorno, CAPEX, OPEX y beneficios tributarios de la Ley 1715.
+- 🔧 12 años dirigiendo mantenimiento industrial, con CAPEX de hasta USD 5 millones al año.
 
-- 👨‍💻 All of my projects are available at [My Portfolio](https://main--joyful-cajeta-55bb48.netlify.app)
+### Formación
 
-- 💬 Ask me about **Ruby on Rails, React and Redux, Javascript, HTML, CSS, Testing and PostgreSQL**
+- 🎓 Máster Universitario en Energías Renovables y Eficiencia Energética, UDIMA (en curso, 2026 – 2027)
+- 🏅 Project Management Professional (PMP®), PMI, 2020
+- 🎓 Especialización en Gerencia de Proyectos, Universidad EAFIT, 2016
+- 🎓 Ingeniero Mecánico, Universidad Tecnológica de Pereira, 1999
+- 🤝 Afiliado de ACAIRE, Asociación Colombiana de Acondicionamiento del Aire y de la Refrigeración
 
-- 📫 How to reach me in **robinbenitez@yahoo.com**
+### Trayectoria
 
-- 🦾 Available to hire 
+| Empresa | Cargo | Periodo |
+|---|---|---|
+| Eneracción | Ingeniero Comercial | 2024 – hoy |
+| Fypasa Construcciones | Ingeniero Mecánico Residente | 2023 – 2024 |
+| Duratex S.A. | Ingeniero de Mantenimiento Mecánico | 2017 – 2020 |
+| Arroz Diana | Jefe de Mantenimiento | 2015 – 2017 |
+| Cooperativa de Caficultores de Manizales | Mantenimiento de plantas de secado | 2013 – 2015 |
+| Cassarella – Integrando Ltda. | Coordinador de Mantenimiento | 2008 – 2013 |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/mecanicorobin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="mecanicorobin" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/linkedin.com/in/robin-benitez-mora" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/robin-benitez-mora" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/robin.benitez.52" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/robin.benitez.52" height="30" width="40" /></a>
-</p>
+### Contacto
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://jasmine.github.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jasmine/jasmine-icon.svg" alt="jasmine" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=robinbenitezmora&show_icons=true&locale=en&layout=compact" alt="robinbenitezmora" /></p>
-
+- 🌐 Portafolio: [main--joyful-cajeta-55bb48.netlify.app](https://main--joyful-cajeta-55bb48.netlify.app)
+- 💼 LinkedIn: [linkedin.com/in/robin-benitez-mora](https://www.linkedin.com/in/robin-benitez-mora)
+- 📫 Correo: **robinbenitez@yahoo.com**
